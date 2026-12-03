@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: caption-keeps-guest-words
+expected_outcome: |
+  A LinkedIn caption for Leo Park built only from his answers. Every quote is his exact wording,
+  nothing is invented about him, it follows the series structure (two-line hook, 'But first' line,
+  hardest part, arrows, advice, closing question, series hashtag) and stays under 3,000 characters.

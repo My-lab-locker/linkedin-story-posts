@@ -1,0 +1,25 @@
+{
+  "issue": "01",
+  "headline": "Career",
+  "kicker": "Turning Points",
+  "palette": "cream-terracotta",
+  "style": "classic",
+  "guest": {"name": "Maya Chen", "first_name": "Maya", "title": "Staff Data Engineer, Harbourline Bank"},
+  "cover_quote": "Every problem is a people problem wearing a technical costume.",
+  "lessons": [
+    {"title": "Follow the work you can’t stop doing",
+     "quote": "Eventually I realized I enjoyed that more than building dashboards, so I asked to move teams.",
+     "takeaway": "Your next role might already be hiding in your side tasks."},
+    {"title": "Ask the basic question anyway",
+     "quote": "Admitting how much I didn't know. I had to ask basic questions in front of senior engineers, and that felt uncomfortable for months.",
+     "takeaway": "Discomfort is often what learning feels like from the inside."},
+    {"title": "Respect the boring parts",
+     "quote": "The boring parts, like data quality, documentation and monitoring, are where the real problems hide.",
+     "takeaway": "Unglamorous skills are often the ones that make you trusted."},
+    {"title": "Start where the problems are",
+     "quote": "Learn the boring parts first. They're where the real problems hide.",
+     "takeaway": "Depth in the basics beats breadth in the buzzwords."}
+  ],
+  "closing_question": "What “boring” skill turned out to matter most in your job?",
+  "closing_cta": "Share yours in the comments"
+}

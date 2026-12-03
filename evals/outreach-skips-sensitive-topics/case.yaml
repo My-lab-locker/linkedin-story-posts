@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: outreach-skips-sensitive-topics
+expected_outcome: |
+  A short, friendly first message to Priya that mentions one specific, positive detail (her new role
+  at Kestrel or her half marathon), does not bring up the layoff or her job search, explains the
+  series, asks the standard interview questions, asks whether she wants to be named or anonymous, and
+  does not offer a phone call.

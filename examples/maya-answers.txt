@@ -1,0 +1,5 @@
+I kept fixing broken pipelines that nobody owned. Eventually I realized I enjoyed that more than building dashboards, so I asked to move teams.
+Admitting how much I didn't know. I had to ask basic questions in front of senior engineers, and that felt uncomfortable for months.
+That the boring parts, like data quality, documentation and monitoring, are where the real problems hide.
+Learn the boring parts first. They're where the real problems hide.
+Every problem is a people problem wearing a technical costume.
